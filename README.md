@@ -6,11 +6,11 @@
 > 学术背景：应用统计学本科  
 > 技术栈：Python、SQL、Pandas、NumPy、Matplotlib、Seaborn、统计推断、回归分析
 
-## 项目导航
+## 项目导航\n\n当前优先推进项目一：UCI Online Retail 电商交易与客户价值分析。
 
 | 项目 | 核心内容 | 技术 | 状态 |
 |---|---|---|---|
-| [01 Python 数据分析](./01-python-data-analysis/) | 数据清洗、探索性分析、可视化与业务洞察 | Python、Pandas | 规划中 |
+| [01 Python 数据分析](./01-python-data-analysis/) | UCI 电商交易分析、RFM、统计检验与可视化 | Python、Pandas、SciPy | 已搭建，可运行 |
 | [02 SQL 商业分析](./02-sql-business-analysis/) | 多表查询、CTE、窗口函数、指标分析 | SQL | 规划中 |
 | [03 应用统计学分析](./03-statistical-analysis/) | 描述统计、假设检验、置信区间、回归分析 | Python、统计学 | 规划中 |
 | [04 综合业务分析](./04-comprehensive-project/) | 从业务问题到数据结论与建议的完整分析 | Python、SQL | 规划中 |
