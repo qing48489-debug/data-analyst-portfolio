@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 from scipy.stats import ttest_ind
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 PROJECT = ROOT / "01-python-data-analysis"
 RAW_DIR = PROJECT / "data" / "raw"
 OUT_DIR = PROJECT / "outputs"
